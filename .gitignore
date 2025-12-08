@@ -6,6 +6,7 @@
 /backend/.env.test
 /backend/.env.local
 /backend/.env.*.local
+/backend/.env.prod
 
 # Next.js
 /frontend/node_modules/

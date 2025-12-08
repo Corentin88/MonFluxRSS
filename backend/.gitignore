@@ -2,3 +2,8 @@
 ###> lexik/jwt-authentication-bundle ###
 /config/jwt/*.pem
 ###< lexik/jwt-authentication-bundle ###
+.env
+.env.prod
+.env.test
+.env.local
+.env.dev
